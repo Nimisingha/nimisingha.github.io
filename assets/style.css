@@ -1,0 +1,129 @@
+/* Colours follow the international civil defence sign: a blue triangle on orange. */
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(fonts/barlow-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:600;font-display:swap;src:url(fonts/barlow-semi-condensed-latin-600-normal.woff2) format("woff2")}
+
+:root{
+  color-scheme:light dark;
+  --orange:#ff7f24; --navy:#0a1b52; --blue:#0f2f94;
+  --bg:light-dark(#ffffff,#08133a);
+  --ink:light-dark(#0a1b52,#f3f5ff);
+  --soft:light-dark(#46517a,#b9c3ea);
+  --line:light-dark(#cfd5ea,#2a3a78);
+  --link:light-dark(#0f2f94,#ffa566);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+h1,h2,h3{font-family:"Barlow Semi Condensed",Barlow,"Arial Narrow",Arial,sans-serif;font-weight:600;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}
+h3{font-size:24px;line-height:1.2}
+ul,ol{list-style:none}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+button,input{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:clamp(18px,4vw,48px)}
+section{padding-block:clamp(56px,8vw,104px)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:#fff;color:#0a1b52;padding:10px 14px}
+
+/* Hero */
+.hero{background:var(--orange);color:var(--navy)}
+.hero a{color:inherit}
+nav{display:flex;flex-wrap:wrap;gap:0 26px;padding-block:14px}
+nav a{padding-block:10px;font-weight:600;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,64px);align-items:center;padding-block:clamp(20px,4vw,52px) clamp(44px,6vw,80px)}
+h1{font-size:clamp(42px,5.6vw,72px);line-height:1}
+.lead{font-size:clamp(20px,2vw,24px);line-height:1.4;font-weight:500;margin-top:22px;max-width:30em}
+.role{margin-top:18px;max-width:34em}
+.links{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:22px}
+.links a{font-weight:600;padding-block:8px}
+
+/* Simulation */
+.sim{background:var(--navy);color:#fff}
+.sim canvas{display:block;width:100%;height:clamp(330px,36vw,440px)}
+.sim-controls{display:flex;flex-wrap:wrap;gap:10px;padding:14px 16px 0}
+.sim button{min-height:44px;padding:8px 14px;background:transparent;border:1.5px solid #8fa3ea;color:#fff;cursor:pointer;font-size:16px;font-weight:500}
+.sim button:hover{border-color:#fff}
+.sim button[aria-pressed=true]{background:#fff;color:#0a1b52;border-color:#fff}
+.sim-result{padding:14px 16px 0;font-size:17px;font-weight:500;font-variant-numeric:tabular-nums;min-height:3.9em}
+.sim figcaption{padding:8px 16px 18px;font-size:15px;line-height:1.5;color:#c9d3fb}
+.dot{display:inline-block;width:.7em;height:.7em;border-radius:50%;margin-right:.3em}
+
+/* About */
+.about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,96px)}
+.about .text p{margin-top:20px;max-width:38em}
+.about .text p:first-of-type{font-size:21px;line-height:1.5}
+.facts dt{font-weight:600}
+.facts dd{color:var(--soft);margin-bottom:18px}
+
+/* Vision */
+.vision{background:var(--blue);color:#fff}
+.vision .big{font:600 clamp(28px,3.6vw,44px)/1.2 "Barlow Semi Condensed",Barlow,sans-serif;margin-top:22px;max-width:24em;text-wrap:pretty}
+.aims{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:52px}
+.aims h3{color:#ffb27a}
+.aims p{margin-top:10px}
+
+/* Research */
+.theme{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:12px clamp(28px,5vw,80px);padding-block:34px;border-top:1px solid var(--line)}
+.theme:first-of-type{margin-top:36px}
+.theme:last-of-type{padding-bottom:0}
+.theme p{max-width:42em}
+.theme li{margin-top:16px;max-width:42em}
+.theme li b,.theme li strong{font-weight:600}
+
+/* Publications */
+.pubs{border-top:1px solid var(--line)}
+.pub-intro{margin-top:16px;color:var(--soft);max-width:44em}
+.pub-tools{display:flex;flex-wrap:wrap;gap:10px;margin-block:28px 8px}
+.pub-tools button{min-height:44px;padding:8px 16px;border:1.5px solid var(--line);background:none;cursor:pointer;font-weight:500}
+.pub-tools button:hover{border-color:var(--ink)}
+.pub-tools button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pub-tools input{flex:1 1 240px;min-height:44px;padding:8px 14px;border:1.5px solid var(--line);background:none}
+.pub-list li{display:grid;grid-template-columns:5.5em minmax(0,1fr);padding-block:20px;border-bottom:1px solid var(--line)}
+.pub-list li[hidden]{display:none}
+.pub-list .year{font:600 22px/1.3 "Barlow Semi Condensed",Barlow,sans-serif}
+.pub-list h3{font:600 18px/1.4 Barlow,sans-serif;max-width:46em;text-wrap:pretty}
+.pub-list p{color:var(--soft);font-size:16px;max-width:52em;margin-top:4px}
+.pub-list p b{color:var(--ink);font-weight:600}
+#pub-count{color:var(--soft);font-size:16px;padding-block:8px}
+
+/* Experience */
+.cv{border-top:1px solid var(--line)}
+.jobs{margin-top:32px}
+.jobs>li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:6px clamp(20px,4vw,56px);padding-block:26px;border-top:1px solid var(--line)}
+.when{font-weight:600}
+.org{color:var(--soft);margin-top:2px}
+.jobs ul{margin-top:12px;max-width:44em;list-style:disc;padding-left:1.1em}
+.jobs ul li{margin-top:6px}
+.jobs>li>div>p:last-child:not(.org){margin-top:10px;max-width:44em}
+.sub{margin-top:64px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(32px,6vw,96px);margin-top:64px}
+.cols li{margin-top:12px;max-width:36em}
+.cols span{color:var(--soft)}
+
+/* Contact */
+.contact{background:var(--orange);color:var(--navy)}
+.contact a{color:inherit}
+.contact .mail{display:inline-block;margin-top:22px;font:600 clamp(22px,3.8vw,44px)/1.2 "Barlow Semi Condensed",Barlow,sans-serif;overflow-wrap:anywhere}
+.contact p{margin-top:16px;max-width:38em}
+
+@media(max-width:900px){
+  .hero-grid,.about{grid-template-columns:minmax(0,1fr)}
+  .aims{grid-template-columns:minmax(0,1fr);margin-top:36px}
+}
+@media(max-width:700px){
+  .theme,.jobs>li,.cols{grid-template-columns:minmax(0,1fr)}
+  .pub-list li{grid-template-columns:minmax(0,1fr)}
+  nav{gap:0 18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.sim,.pub-tools,nav{display:none}}
+.cols span{display:block;font-size:16px}
+@media(min-width:901px){.sim-controls{gap:8px}.sim button{font-size:15px;padding-inline:11px}}

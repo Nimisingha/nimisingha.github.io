@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dr Nimisingha Jacob Amakama</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Research portfolio of Dr Nimisingha Jacob Amakama, postdoctoral researcher in disaster risk reduction, emergency management and healthcare resilience at Dublin City University.">
+<meta property="og:title" content="Dr Nimisingha Jacob Amakama">
+<meta property="og:description" content="Disaster risk reduction, emergency management and healthcare resilience.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ff7f24' d='M0 0h32v32H0z'/%3E%3Cpath fill='%230f2f94' d='M16 6l11 20H5z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Nimisingha Jacob Amakama","honorificPrefix":"Dr","jobTitle":"Postdoctoral Researcher","affiliation":{"@type":"CollegeOrUniversity","name":"Dublin City University"},"sameAs":["https://orcid.org/0000-0001-9172-2866","https://scholar.google.com/citations?user=ucM-m_wAAAAJ","https://www.linkedin.com/in/dr-amakama/","https://www.researchgate.net/profile/Nimisingha-Amakama"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<header class="hero">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#vision">Vision</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <h1>Nimisingha Jacob Amakama</h1>
+        <p class="lead">I study how hospitals and emergency services can respond better when disaster strikes.</p>
+        <p class="role">Postdoctoral researcher in disaster risk management and civil protection at Dublin City University Business School. PhD, IMT Mines Alès.</p>
+        <p class="links">
+          <a href="https://scholar.google.com/citations?user=ucM-m_wAAAAJ&amp;hl=en">Google Scholar</a>
+          <a href="https://www.researchgate.net/profile/Nimisingha-Amakama">ResearchGate</a>
+          <a href="https://orcid.org/0000-0001-9172-2866">ORCID</a>
+          <a href="https://www.linkedin.com/in/dr-amakama/">LinkedIn</a>
+        </p>
+      </div>
+      <figure class="sim">
+        <div class="sim-controls" role="group" aria-label="Simulation settings">
+          <button type="button" data-rule="nearest" aria-pressed="true">Nearest hospital</button>
+          <button type="button" data-rule="wait" aria-pressed="false">Shortest expected wait</button>
+          <button type="button" id="sim-field" aria-pressed="false">Field hospital</button>
+          <button type="button" id="sim-play">Pause</button>
+        </div>
+        <canvas id="sim-canvas" role="img" aria-label="Animated map of ambulances carrying 36 casualties from an industrial incident to hospitals"></canvas>
+        <p class="sim-result" id="sim-result"></p>
+        <figcaption>
+          Choose where ambulances go, or add a field hospital.
+          <span class="dot" style="background:#ff5a5a"></span>Immediate
+          <span class="dot" style="background:#ffd23f"></span>Delayed
+          <span class="dot" style="background:#5fe09a"></span>Minor.
+          A simplified illustration of the questions I model. It is not the published model, and its numbers are not findings.
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap about">
+    <div class="text">
+      <h2>About</h2>
+      <p>I am a disaster risk reduction specialist with nine years of experience across Europe and Africa in emergency preparedness, crisis management, civil protection, and the resilience of healthcare and emergency response systems.</p>
+      <p>My doctoral research at IMT Mines Alès designed an interoperable mobile field hospital for the oil and gas industry. I built scenario-based models of disaster response and evacuation that reduced simulated mortality by 17% and simulated emergency response delays by 15%.</p>
+      <p>At Dublin City University I now work on <a href="https://civil-protection-knowledge-network.europa.eu/projects/eumaplus">EUMAplus</a>, an EU-funded project creating open-access digital education in disaster risk management and civil protection. I also direct risk and resilience programmes for the Civil Alliance for Climate Protection and Education in Nigeria.</p>
+    </div>
+    <dl class="facts">
+      <dt>Based in</dt><dd>Dublin, Ireland</dd>
+      <dt>PhD, Information and Communication Sciences, 2024</dt><dd>École des Mines d'Alès (IMT Mines Alès), France</dd>
+      <dt>MSc, Environmental Engineering, 2015</dt><dd>University of Strathclyde, Glasgow, United Kingdom</dd>
+      <dt>B.Tech, Chemical/Petrochemical Engineering, 2007</dt><dd>Rivers State University, Port Harcourt, Nigeria</dd>
+      <dt>Languages</dt><dd>English (fluent), French (basic, improving)</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="vision" class="vision">
+  <div class="wrap">
+    <h2>Vision</h2>
+    <p class="big">I want disaster plans to be tested before they are needed, hospitals to work as one system during a crisis, and the knowledge behind both to be open to everyone.</p>
+    <div class="aims">
+      <div>
+        <h3>Test plans before the emergency</h3>
+        <p>Simulation, tabletop games and exercises let decision-makers see the consequences of a choice, such as where to send an ambulance, while there is still time to change it.</p>
+      </div>
+      <div>
+        <h3>Connect care across hospitals</h3>
+        <p>Field hospitals and regional hospitals need shared data and shared procedures, so that patients can be transferred and followed up without gaps in their care.</p>
+      </div>
+      <div>
+        <h3>Put knowledge in people's hands</h3>
+        <p>Preparedness starts in communities. Open courses, podcasts and local training can bring disaster risk education to those who live with the risk.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+
+    <div class="theme">
+      <h3>Modelling disaster response</h3>
+      <div>
+        <p>Agent-based simulation of ambulance dispatch, evacuation and hospital surge after industrial disasters, with tabletop role-playing games used to check whether the models hold up.</p>
+        <ul>
+          <li><strong>Ambulance strategy and patient mortality.</strong> A NetLogo model of a mobile field hospital supporting a regional hospital after an oil and gas explosion. <a href="https://doi.org/10.5055/jem.0947">Read the 2026 paper</a></li>
+          <li><strong>Medical surge planning toolkit.</strong> Simulation and gaming materials for getting the right patient to the right hospital. <a href="https://doi.org/10.5281/zenodo.24931171">See the toolkit on Zenodo</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="theme">
+      <h3>Field hospitals and interoperability</h3>
+      <div>
+        <p>How mobile field hospitals and regional hospitals exchange information, transfer patients and keep care continuous.</p>
+        <ul>
+          <li><strong>Continuity of care after the 2010 Haiti earthquake (2024).</strong> Analysed barriers to collaboration between mobile and regional hospitals, and designed the Dynamic Healthcare Collaboration and Information Exchange Framework (DHCIEF).</li>
+          <li><strong>H114 COVID-19 field hospital, Spain (2023).</strong> Assessed technical, syntactic and semantic interoperability gaps, and proposed TELEMED-EOS, which combines telemedicine with an emergency medical operating system.</li>
+          <li><strong>Field hospitals in oil and gas operations, France (2022).</strong> Defined governance, logistics, interoperability and medical data requirements for a high-risk industry.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="theme">
+      <h3>Disaster risk education</h3>
+      <div>
+        <p>Gap analysis, needs assessment and design of a massive open online course and podcast series for the public across Europe, through the EU-funded EUMAplus project.</p>
+      </div>
+    </div>
+
+    <div class="theme">
+      <h3>Cyber risk in healthcare</h3>
+      <div>
+        <p>Collaborative work on what past cyberattacks on healthcare can teach hospitals about protecting themselves, covering <a href="https://doi.org/10.5055/jem.0968">attack trends</a> and <a href="https://doi.org/10.5055/jem.1004">risk mitigation</a>.</p>
+      </div>
+    </div>
+
+    <div class="theme">
+      <h3>Environment and public health</h3>
+      <div>
+        <p>Oil spills, drinking water, soil pollution and emissions in Nigeria, with a focus on the Niger Delta.</p>
+        <ul>
+          <li><strong>Energy and carbon audit, Recovery Across Mental Health, United Kingdom (2015).</strong> Calculated a baseline footprint of 41.1 tCO₂e and identified potential savings of about £2,700 and 10.5 tCO₂e a year.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="publications" class="pubs">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <p class="pub-intro">My name is in bold. Earlier papers are listed under Nimisingha DS.</p>
+    <div class="pub-tools" hidden>
+      <button type="button" data-show="journal" aria-pressed="true">Journal articles</button>
+      <button type="button" data-show="other" aria-pressed="false">Chapter and preprints</button>
+      <button type="button" data-show="talk" aria-pressed="false">Conferences</button>
+      <button type="button" data-show="progress" aria-pressed="false">In progress</button>
+      <button type="button" data-show="all" aria-pressed="false">All</button>
+      <input type="search" id="pub-search" placeholder="Search title, author or journal" aria-label="Search publications">
+    </div>
+    <p id="pub-count" role="status"></p>
+    <!-- To add a publication, copy one <li> block below. data-type is journal, other, talk or progress. -->
+    <ol class="pub-list">
+        <li data-type="journal">
+          <span class="year">2026</span>
+          <div>
+            <h3><a href="https://doi.org/10.5055/jem.0947">An evaluation of the effect of ambulance strategy on patient mortality outcome from hospital systems: A simulation study in the context of industrial disaster response</a></h3>
+            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW, Zacharewicz G, Ahmed NB</p>
+            <p>Journal of Emergency Management, 24(7), 117–132</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2026</span>
+          <div>
+            <h3><a href="https://doi.org/10.5055/jem.0968">Cyberattack trends in healthcare: A comparative analysis of publicly available incident databases</a></h3>
+            <p>Shombot ES, Dusserre G, Bestak R, Ahmed NB, <b>Amakama NJ</b>, Ogbonoko JF, Ukwuoma HC</p>
+            <p>Journal of Emergency Management, 24(7), 79–96</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2026</span>
+          <div>
+            <h3><a href="https://doi.org/10.5055/jem.1004">Mitigating cyber risks in healthcare: Leveraging historical data for future protection</a></h3>
+            <p>Shombot ES, Dusserre G, Bestak R, Ahmed NB, <b>Amakama NJ</b>, Ogbonoko JF, Ukwuoma HC</p>
+            <p>Journal of Emergency Management, 24(7), 97–108</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2025</span>
+          <div>
+            <h3><a href="https://doi.org/10.4236/ojogas.2025.102002">Enhancing methane emissions management in Nigeria's oil and gas sectors: A comprehensive policy and strategic framework</a></h3>
+            <p>Raimi M, Ezekwe I, Agusomu T, Enyinnaya O, <b>Amakama NJ</b>, German I</p>
+            <p>Open Journal of Yangtze Oil and Gas, 10, 31–62</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2024</span>
+          <div>
+            <h3>An agent-based simulation study on ambulance dispatch policies and patient mortality in hospital disaster response</h3>
+            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW, Zacharewicz G</p>
+            <p>International Journal of Emergency Management, 19(1), 25–50</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2024</span>
+          <div>
+            <h3><a href="https://doi.org/10.54536/ajmri.v3i4.2937">How effective are tabletop role-playing games in validating disaster response models?</a></h3>
+            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW, Zacharewicz G</p>
+            <p>American Journal of Multidisciplinary Research and Innovation, 3(4), 49–61</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2024</span>
+          <div>
+            <h3>Enhancing interoperability and response coordination in disaster settings: Review of methodological frameworks</h3>
+            <p>Petrica A, Lawan MI, <b>Amakama NJ</b>, Dusserre G</p>
+            <p>American Journal of Medical Science and Innovation, 3(2), 131–141</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2024</span>
+          <div>
+            <h3>Fostering mobile field hospital collaboration during disaster response</h3>
+            <p>Lawan MI, <b>Amakama NJ</b>, Dusserre G, et al.</p>
+            <p>American Journal of Physical Education and Health Science, 2(2), 86–96</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2022</span>
+          <div>
+            <h3>An environmental/scientific report into the crude oil spillage incidence in Tein community, Biseni, Bayelsa state, Nigeria</h3>
+            <p>Olalekan MR, Albert O, Iyingiala AA, <b>Nimisingha DS</b>, Telu M</p>
+            <p>Journal of Environmental Chemistry and Toxicology, 6(4), 1–6</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2021</span>
+          <div>
+            <h3><a href="https://doi.org/10.55151/ijeedu.v3i3.64">Environmental fate of toxic volatile organics from oil spills in the Niger Delta region, Nigeria</a></h3>
+            <p><b>Nimisingha DS</b>, Knapp CW, Raimi MO, Nimlang NH</p>
+            <p>International Journal of Environment, Engineering and Education, 3(3), 89–101</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2020</span>
+          <div>
+            <h3>Leaving no one behind? Drinking water challenge on the rise in Niger Delta region of Nigeria: A review</h3>
+            <p>Raimi MO, Omini DE, Akpojubaro EH, Odipe OE, <b>Nimisingha DS</b>, Anu B, Owobi OE</p>
+            <p>Review article, May 2020</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2020</span>
+          <div>
+            <h3>Health impact assessment: Expanding public policy tools for promoting sustainable development goals (SDGs) in Nigeria</h3>
+            <p>Raimi MO, Adindu IB, Udensi EO, Funmilayo AA, Opufou T, <b>Nimisingha DS</b>, … Adeniji AO</p>
+            <p>EC Emergency Medicine and Critical Care</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2019</span>
+          <div>
+            <h3>“Digging deeper” evidence on water crisis and its solution in Nigeria for Bayelsa state: A study of current scenario</h3>
+            <p>Olalekan RM, Adedoyin OO, Ayibatonbira A, Anu B, Emmanuel OO, <b>Nimisingha DS</b></p>
+            <p>International Journal of Hydrology, 3(4), 244–257</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2019</span>
+          <div>
+            <h3>Assessment of environmental sanitation, food safety knowledge, handling practice among food handlers of Bukateria complexes in Iju Town, Akure North of Ondo-State, Nigeria</h3>
+            <p>Odipe OE, Raimi MO, <b>Nimisingha D</b>, Funmilayo AA</p>
+            <p>Acta Scientific Nutritional Health, 3(6)</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2018</span>
+          <div>
+            <h3>Health risk assessment on heavy metals ingestion through groundwater drinking pathway for residents in an oil and gas producing area of Rivers State, Nigeria</h3>
+            <p>Raimi MO, <b>Nimisingha DS</b>, Odipe OE, Olalekan AS</p>
+            <p>Open Journal of Yangtze Oil and Gas, 3, 191–206</p>
+          </div>
+        </li>
+        <li data-type="journal">
+          <span class="year">2009</span>
+          <div>
+            <h3>Adsorption and treatment of organic contaminants using activated carbon from waste Nigerian bamboo</h3>
+            <p>Ademiluyi FT, Amadi SA, <b>Amakama NJ</b></p>
+            <p>Journal of Applied Sciences and Environmental Management, 13(3)</p>
+          </div>
+        </li>
+        <li data-type="other">
+          <span class="year">2022</span>
+          <div>
+            <h3><a href="https://hal.mines-ales.fr/hal-03770882">Leaving no one behind: Impact of soil pollution on biodiversity in the global south: A global call for action</a></h3>
+            <p>Raimi MO, Iyingiala AA, Sawyerr OH, Saliu AO, Ebuete AW, Emberru RE, <b>Nimisingha DS</b>, Osungbemiro WB</p>
+            <p>Book chapter in Biodiversity in Africa: Potentials, Threats and Conservation, 205–237. Springer Nature Singapore</p>
+          </div>
+        </li>
+        <li data-type="other">
+          <span class="year">2026</span>
+          <div>
+            <h3><a href="https://doi.org/10.5281/zenodo.24931171">Getting the right patient to the right hospital: A simulation-and-gaming toolkit for planning medical surge response in the oil and gas industry</a></h3>
+            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW</p>
+            <p>Preprint, Zenodo</p>
+          </div>
+        </li>
+        <li data-type="other">
+          <span class="year">2024</span>
+          <div>
+            <h3>Assessing air quality at waste dump site of Plateau State University, Bokkos, Nigeria: Evaluating socio-economic and health implications for the community</h3>
+            <p>Jatau SS, Kakwi JD, Raimi MO, Babatunde AA, Ayeleso AO, <b>Amakama NJ</b>, … Abdulraheem FA</p>
+            <p>Preprint</p>
+          </div>
+        </li>
+        <li data-type="talk">
+          <span class="year">2026</span>
+          <div>
+            <h3>Waste-to-energy potential and environmental burden of gas flaring in the Niger Delta: A twelve-year kernel density analysis</h3>
+            <p>Raimi MO, <b>Amakama NJ</b>, Akayinaboderi AE</p>
+            <p>SPECTRA International Conference, 3(1), 130–132. Koozakar Publishers</p>
+          </div>
+        </li>
+        <li data-type="talk">
+          <span class="year">2026</span>
+          <div>
+            <h3>Enhancing collaboration and interoperability in disaster healthcare systems: A simulation-based narrative review of emergency department coordination</h3>
+            <p><b>Amakama NJ</b>, Dusserre G</p>
+            <p>Paper, TIEMS Hybrid Annual Conference, China</p>
+          </div>
+        </li>
+        <li data-type="talk">
+          <span class="year">2025</span>
+          <div>
+            <h3>Demystifying AI/ML in cybersecurity: Theory, assumptions, and practical deployment gap</h3>
+            <p>Shombot ES, Dusserre G, Bestak R, Ahmed NB, <b>Amakama NJ</b>, Ogbonoko JF, Ukwuoma HC</p>
+            <p>Paper, TIEMS Hybrid Annual Conference, Brindisi, Italy</p>
+          </div>
+        </li>
+        <li data-type="talk">
+          <span class="year">2024</span>
+          <div>
+            <h3>Predicting the impact of mobile field hospital deployment on emergency department wait times: An agent-based simulation</h3>
+            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW</p>
+            <p>Paper, International Conference on Healthcare Simulation Technologies (ICHST-24), Munich</p>
+          </div>
+        </li>
+        <li data-type="talk">
+          <span class="year">2023</span>
+          <div>
+            <h3>Assessing patient mortality outcomes in disaster scenarios: An agent-based modelling approach</h3>
+            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW</p>
+            <p>Poster, Qatar Process Safety Symposium, Doha</p>
+          </div>
+        </li>
+        <li data-type="talk">
+          <span class="year">2023</span>
+          <div>
+            <h3>An evaluation of the effect of ambulance strategy on patient mortality outcome from hospital systems: A simulation study in the context of industrial disaster response</h3>
+            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW</p>
+            <p>Paper, TIEMS Hybrid Annual Conference, South Africa</p>
+          </div>
+        </li>
+        <li data-type="talk">
+          <span class="year">2023</span>
+          <div>
+            <h3>Risk management and disaster response in the oil and gas industry: Modelling and implementation of interoperable healthcare systems solution for disaster response in the oil and gas industry</h3>
+            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW, Zacharewicz G</p>
+            <p>Poster, Colloque IMT 2023: Sécurité et Résilience, Paris</p>
+          </div>
+        </li>
+        <li data-type="talk">
+          <span class="year">2022</span>
+          <div>
+            <h3>Risk management and disaster response in the oil and gas industry: Set-up, design, and implementation of innovative and interoperable solutions for a mobile field hospital dedicated to the oil and gas industry</h3>
+            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A</p>
+            <p>Poster, Colloque IMT: Gestion de crise et numérique, Paris</p>
+          </div>
+        </li>
+        <li data-type="progress">
+          <span class="year">2026</span>
+          <div>
+            <h3>Beyond the exercise: Evaluating outcomes and organisational learning in multi-agency disaster preparedness simulations: A systematic review</h3>
+            <p><b>Amakama NJ</b>, Brown GB, McMullan C</p>
+            <p>In preparation</p>
+          </div>
+        </li>
+        <li data-type="progress">
+          <span class="year">2026</span>
+          <div>
+            <h3>Evaluating mobile field hospitals deployment as a disaster response strategy in reducing emergency departments' wait times: A simulation study</h3>
+            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW</p>
+            <p>Under review</p>
+          </div>
+        </li>
+        <li data-type="progress">
+          <span class="year">2026</span>
+          <div>
+            <h3>Transforming disaster response: Narrative review on harnessing telemedicine and emergency medical operating system (EMOS) integration</h3>
+            <p><b>Amakama NJ</b>, Raimi MO, Lawan MI, Petrica A, et al.</p>
+            <p>In preparation</p>
+          </div>
+        </li>
+        <li data-type="progress">
+          <span class="year">2026</span>
+          <div>
+            <h3>The MARPOL Convention, maritime decarbonisation and tidal ecosystem health in Nigeria: A narrative review</h3>
+            <p>Ayibatonbira AA, <b>Amakama NJ</b>, Raimi MO</p>
+            <p>In preparation</p>
+          </div>
+        </li>
+    </ol>
+  </div>
+</section>
+
+<section id="experience" class="cv">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ol class="jobs">
+      <li>
+        <p class="when">Oct 2026 to present</p>
+        <div>
+          <h3>Postdoctoral Researcher, EUMAplus</h3>
+          <p class="org">Dublin City University Business School, Ireland</p>
+          <ul>
+            <li>Research and gap analysis of digital education in disaster risk management and civil protection.</li>
+            <li>Needs assessment, learning outcomes and content planning for the online course and podcast series.</li>
+            <li>Reports, policy briefs and stakeholder engagement for an international consortium.</li>
+            <li>Online learning content and tutorial support for teaching.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">Feb 2025 to present</p>
+        <div>
+          <h3>Programs Director, Risk and Resilience</h3>
+          <p class="org">Civil Alliance for Climate Protection and Education (CACPE), Nigeria, remote</p>
+          <ul>
+            <li>Lead community-based disaster risk reduction and resilience programmes.</li>
+            <li>Designed preparedness and risk education that raised community awareness and preparedness by 23%.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">Feb 2023 to Feb 2024</p>
+        <div>
+          <h3>State Team Lead</h3>
+          <p class="org">Civil Alliance for Climate Protection and Education (CACPE), Nigeria, remote</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">Oct 2021 to Sep 2024</p>
+        <div>
+          <h3>Applied Research Scientist, Emergency and Disaster Systems</h3>
+          <p class="org">École des Mines d'Alès, France</p>
+          <ul>
+            <li>Developed predictive disaster response, evacuation and crisis management models.</li>
+            <li>Assessed risk, vulnerability and resilience in healthcare and emergency response systems.</li>
+            <li>Ran scenario-based training and simulation exercises for decision-makers and public authorities.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">Aug 2020 to Sep 2021</p>
+        <div>
+          <h3>Project Coordinator</h3>
+          <p class="org">Association for HSE Awareness International, Nigeria</p>
+          <ul>
+            <li>Coordinated safety and emergency preparedness programmes, improving response awareness by more than 15%.</li>
+            <li>Designed emergency response and crisis management protocols for schools and public-sector organisations.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">Aug 2016 to Aug 2017</p>
+        <div>
+          <h3>Engineering Design Trainee</h3>
+          <p class="org">Marine Platforms Limited, Nigeria</p>
+          <ul><li>Supervised sea-fastening and offshore preparation, reducing incidents and near misses by 10%.</li></ul>
+        </div>
+      </li>
+      <li>
+        <p class="when">Mar 2012 to Jun 2014</p>
+        <div>
+          <h3>Chemical Process Engineer</h3>
+          <p class="org">Epic Refinery &amp; Petrochemical Industries, Abuja, Nigeria</p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="cols">
+      <div>
+        <h3>Teaching and supervision</h3>
+        <ul>
+          <li>MSc project supervision, IMT Mines Alès, 2022 to 2024 <span>Field hospitals in oil and gas, interoperability at the H114 field hospital, and continuity of care</span></li>
+          <li>Teaching support, DCU Business School, 2026 to present</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Awards and scholarships</h3>
+        <ul>
+          <li>PTDF Overseas Scholarship, PhD, France <span>2021 to 2024</span></li>
+          <li>PTDF Overseas Scholarship, MSc, United Kingdom <span>2014 to 2015</span></li>
+          <li>Runner-up, Best Graduating Student, Chemical/Petrochemical Engineering, Rivers State University <span>2008</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Certifications</h3>
+        <ul>
+          <li>FEMA IS-100, Incident Command System <span>2026</span></li>
+          <li>FEMA IS-200, Basic Incident Command System <span>in progress</span></li>
+          <li>Disaster Preparedness and Emergency Action <span>2025</span></li>
+          <li>NEBOSH International General Certificate <span>2024</span></li>
+          <li>ISO 31000 Enterprise Risk Management <span>2024</span></li>
+          <li>ISO 45001 and ISO 14001, awareness <span>2024</span></li>
+          <li>Project Management Essentials <span>2023</span></li>
+          <li>Carbon Footprinting and Energy Auditing <span>2015</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Memberships and editorial work</h3>
+        <ul>
+          <li>Member, Emergency Management Institute of Ireland</li>
+          <li>Editorial Board Member, Global Journal of Environmental Science &amp; Sustainability</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact" class="contact">
+  <section class="wrap">
+    <h2>Contact</h2>
+    <a class="mail" href="mailto:nimisingha.amakama@gmail.com">nimisingha.amakama@gmail.com</a>
+    <p>Write to me about research collaboration, disaster preparedness exercises, teaching or speaking.</p>
+    <p class="links">
+      <a href="https://scholar.google.com/citations?user=ucM-m_wAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://www.researchgate.net/profile/Nimisingha-Amakama">ResearchGate</a>
+      <a href="https://orcid.org/0000-0001-9172-2866">ORCID</a>
+      <a href="https://www.linkedin.com/in/dr-amakama/">LinkedIn</a>
+    </p>
+  </section>
+</footer>
+<script src="assets/simulation.js"></script>
+<script src="assets/publications.js"></script>
+</body>
+</html>
