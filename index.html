@@ -7,7 +7,7 @@
 <meta name="description" content="Research portfolio of Dr Nimisingha Jacob Amakama, postdoctoral researcher in disaster risk reduction, emergency management and healthcare resilience at Dublin City University.">
 <meta property="og:title" content="Dr Nimisingha Jacob Amakama">
 <meta property="og:description" content="Disaster risk reduction, emergency management and healthcare resilience.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ff7f24' d='M0 0h32v32H0z'/%3E%3Cpath fill='%230f2f94' d='M16 6l11 20H5z'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23dbe5e8' d='M0 0h32v32H0z'/%3E%3Cpath fill='%233a5a6e' d='M16 6l11 20H5z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Nimisingha Jacob Amakama","honorificPrefix":"Dr","jobTitle":"Postdoctoral Researcher","affiliation":{"@type":"CollegeOrUniversity","name":"Dublin City University"},"sameAs":["https://orcid.org/0000-0001-9172-2866","https://scholar.google.com/citations?user=ucM-m_wAAAAJ","https://www.linkedin.com/in/dr-amakama/","https://www.researchgate.net/profile/Nimisingha-Amakama"]}
@@ -22,7 +22,7 @@
       <a href="#about">About</a>
       <a href="#vision">Vision</a>
       <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
+      <a href="publications.html">Publications</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -38,23 +38,7 @@
           <a href="https://www.linkedin.com/in/dr-amakama/">LinkedIn</a>
         </p>
       </div>
-      <figure class="sim">
-        <div class="sim-controls" role="group" aria-label="Simulation settings">
-          <button type="button" data-rule="nearest" aria-pressed="true">Nearest hospital</button>
-          <button type="button" data-rule="wait" aria-pressed="false">Shortest expected wait</button>
-          <button type="button" id="sim-field" aria-pressed="false">Field hospital</button>
-          <button type="button" id="sim-play">Pause</button>
-        </div>
-        <canvas id="sim-canvas" role="img" aria-label="Animated map of ambulances carrying 36 casualties from an industrial incident to hospitals"></canvas>
-        <p class="sim-result" id="sim-result"></p>
-        <figcaption>
-          Choose where ambulances go, or add a field hospital.
-          <span class="dot" style="background:#ff5a5a"></span>Immediate
-          <span class="dot" style="background:#ffd23f"></span>Delayed
-          <span class="dot" style="background:#5fe09a"></span>Minor.
-          A simplified illustration of the questions I model. It is not the published model, and its numbers are not findings.
-        </figcaption>
-      </figure>
+      <img class="portrait" src="assets/portrait.jpg" width="900" height="1157" alt="Portrait of Dr Nimisingha Jacob Amakama">
     </div>
   </div>
 </header>
@@ -114,6 +98,26 @@
       </div>
     </div>
 
+    <div class="sim-row">
+      <figure class="sim">
+        <div class="sim-controls" role="group" aria-label="Simulation settings">
+          <button type="button" data-rule="nearest" aria-pressed="true">Nearest hospital</button>
+          <button type="button" data-rule="wait" aria-pressed="false">Shortest expected wait</button>
+          <button type="button" id="sim-field" aria-pressed="false">Field hospital</button>
+          <button type="button" id="sim-play">Pause</button>
+        </div>
+        <canvas id="sim-canvas" role="img" aria-label="Animated map of ambulances carrying 36 casualties from an industrial incident to hospitals"></canvas>
+        <p class="sim-result" id="sim-result"></p>
+        <figcaption>
+          Choose where ambulances go, or add a field hospital.
+          <span class="dot" style="background:#e58f80"></span>Immediate
+          <span class="dot" style="background:#e6cb82"></span>Delayed
+          <span class="dot" style="background:#9cc7a8"></span>Minor.
+          A simplified illustration of the questions I model. It is not the published model, and its numbers are not findings.
+        </figcaption>
+      </figure>
+    </div>
+
     <div class="theme">
       <h3>Field hospitals and interoperability</h3>
       <div>
@@ -154,20 +158,9 @@
 
 <section id="publications" class="pubs">
   <div class="wrap">
-    <h2>Publications</h2>
-    <p class="pub-intro">My name is in bold. Earlier papers are listed under Nimisingha DS.</p>
-    <div class="pub-tools" hidden>
-      <button type="button" data-show="journal" aria-pressed="true">Journal articles</button>
-      <button type="button" data-show="other" aria-pressed="false">Chapter and preprints</button>
-      <button type="button" data-show="talk" aria-pressed="false">Conferences</button>
-      <button type="button" data-show="progress" aria-pressed="false">In progress</button>
-      <button type="button" data-show="all" aria-pressed="false">All</button>
-      <input type="search" id="pub-search" placeholder="Search title, author or journal" aria-label="Search publications">
-    </div>
-    <p id="pub-count" role="status"></p>
-    <!-- To add a publication, copy one <li> block below. data-type is journal, other, talk or progress. -->
+    <h2>Selected publications</h2>
     <ol class="pub-list">
-        <li data-type="journal">
+        <li data-type="journal" data-doi="10.5055/jem.0947">
           <span class="year">2026</span>
           <div>
             <h3><a href="https://doi.org/10.5055/jem.0947">An evaluation of the effect of ambulance strategy on patient mortality outcome from hospital systems: A simulation study in the context of industrial disaster response</a></h3>
@@ -175,135 +168,7 @@
             <p>Journal of Emergency Management, 24(7), 117–132</p>
           </div>
         </li>
-        <li data-type="journal">
-          <span class="year">2026</span>
-          <div>
-            <h3><a href="https://doi.org/10.5055/jem.0968">Cyberattack trends in healthcare: A comparative analysis of publicly available incident databases</a></h3>
-            <p>Shombot ES, Dusserre G, Bestak R, Ahmed NB, <b>Amakama NJ</b>, Ogbonoko JF, Ukwuoma HC</p>
-            <p>Journal of Emergency Management, 24(7), 79–96</p>
-          </div>
-        </li>
-        <li data-type="journal">
-          <span class="year">2026</span>
-          <div>
-            <h3><a href="https://doi.org/10.5055/jem.1004">Mitigating cyber risks in healthcare: Leveraging historical data for future protection</a></h3>
-            <p>Shombot ES, Dusserre G, Bestak R, Ahmed NB, <b>Amakama NJ</b>, Ogbonoko JF, Ukwuoma HC</p>
-            <p>Journal of Emergency Management, 24(7), 97–108</p>
-          </div>
-        </li>
-        <li data-type="journal">
-          <span class="year">2025</span>
-          <div>
-            <h3><a href="https://doi.org/10.4236/ojogas.2025.102002">Enhancing methane emissions management in Nigeria's oil and gas sectors: A comprehensive policy and strategic framework</a></h3>
-            <p>Raimi M, Ezekwe I, Agusomu T, Enyinnaya O, <b>Amakama NJ</b>, German I</p>
-            <p>Open Journal of Yangtze Oil and Gas, 10, 31–62</p>
-          </div>
-        </li>
-        <li data-type="journal">
-          <span class="year">2024</span>
-          <div>
-            <h3>An agent-based simulation study on ambulance dispatch policies and patient mortality in hospital disaster response</h3>
-            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW, Zacharewicz G</p>
-            <p>International Journal of Emergency Management, 19(1), 25–50</p>
-          </div>
-        </li>
-        <li data-type="journal">
-          <span class="year">2024</span>
-          <div>
-            <h3><a href="https://doi.org/10.54536/ajmri.v3i4.2937">How effective are tabletop role-playing games in validating disaster response models?</a></h3>
-            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW, Zacharewicz G</p>
-            <p>American Journal of Multidisciplinary Research and Innovation, 3(4), 49–61</p>
-          </div>
-        </li>
-        <li data-type="journal">
-          <span class="year">2024</span>
-          <div>
-            <h3>Enhancing interoperability and response coordination in disaster settings: Review of methodological frameworks</h3>
-            <p>Petrica A, Lawan MI, <b>Amakama NJ</b>, Dusserre G</p>
-            <p>American Journal of Medical Science and Innovation, 3(2), 131–141</p>
-          </div>
-        </li>
-        <li data-type="journal">
-          <span class="year">2024</span>
-          <div>
-            <h3>Fostering mobile field hospital collaboration during disaster response</h3>
-            <p>Lawan MI, <b>Amakama NJ</b>, Dusserre G, et al.</p>
-            <p>American Journal of Physical Education and Health Science, 2(2), 86–96</p>
-          </div>
-        </li>
-        <li data-type="journal">
-          <span class="year">2022</span>
-          <div>
-            <h3>An environmental/scientific report into the crude oil spillage incidence in Tein community, Biseni, Bayelsa state, Nigeria</h3>
-            <p>Olalekan MR, Albert O, Iyingiala AA, <b>Nimisingha DS</b>, Telu M</p>
-            <p>Journal of Environmental Chemistry and Toxicology, 6(4), 1–6</p>
-          </div>
-        </li>
-        <li data-type="journal">
-          <span class="year">2021</span>
-          <div>
-            <h3><a href="https://doi.org/10.55151/ijeedu.v3i3.64">Environmental fate of toxic volatile organics from oil spills in the Niger Delta region, Nigeria</a></h3>
-            <p><b>Nimisingha DS</b>, Knapp CW, Raimi MO, Nimlang NH</p>
-            <p>International Journal of Environment, Engineering and Education, 3(3), 89–101</p>
-          </div>
-        </li>
-        <li data-type="journal">
-          <span class="year">2020</span>
-          <div>
-            <h3>Leaving no one behind? Drinking water challenge on the rise in Niger Delta region of Nigeria: A review</h3>
-            <p>Raimi MO, Omini DE, Akpojubaro EH, Odipe OE, <b>Nimisingha DS</b>, Anu B, Owobi OE</p>
-            <p>Review article, May 2020</p>
-          </div>
-        </li>
-        <li data-type="journal">
-          <span class="year">2020</span>
-          <div>
-            <h3>Health impact assessment: Expanding public policy tools for promoting sustainable development goals (SDGs) in Nigeria</h3>
-            <p>Raimi MO, Adindu IB, Udensi EO, Funmilayo AA, Opufou T, <b>Nimisingha DS</b>, … Adeniji AO</p>
-            <p>EC Emergency Medicine and Critical Care</p>
-          </div>
-        </li>
-        <li data-type="journal">
-          <span class="year">2019</span>
-          <div>
-            <h3>“Digging deeper” evidence on water crisis and its solution in Nigeria for Bayelsa state: A study of current scenario</h3>
-            <p>Olalekan RM, Adedoyin OO, Ayibatonbira A, Anu B, Emmanuel OO, <b>Nimisingha DS</b></p>
-            <p>International Journal of Hydrology, 3(4), 244–257</p>
-          </div>
-        </li>
-        <li data-type="journal">
-          <span class="year">2019</span>
-          <div>
-            <h3>Assessment of environmental sanitation, food safety knowledge, handling practice among food handlers of Bukateria complexes in Iju Town, Akure North of Ondo-State, Nigeria</h3>
-            <p>Odipe OE, Raimi MO, <b>Nimisingha D</b>, Funmilayo AA</p>
-            <p>Acta Scientific Nutritional Health, 3(6)</p>
-          </div>
-        </li>
-        <li data-type="journal">
-          <span class="year">2018</span>
-          <div>
-            <h3>Health risk assessment on heavy metals ingestion through groundwater drinking pathway for residents in an oil and gas producing area of Rivers State, Nigeria</h3>
-            <p>Raimi MO, <b>Nimisingha DS</b>, Odipe OE, Olalekan AS</p>
-            <p>Open Journal of Yangtze Oil and Gas, 3, 191–206</p>
-          </div>
-        </li>
-        <li data-type="journal">
-          <span class="year">2009</span>
-          <div>
-            <h3>Adsorption and treatment of organic contaminants using activated carbon from waste Nigerian bamboo</h3>
-            <p>Ademiluyi FT, Amadi SA, <b>Amakama NJ</b></p>
-            <p>Journal of Applied Sciences and Environmental Management, 13(3)</p>
-          </div>
-        </li>
-        <li data-type="other">
-          <span class="year">2022</span>
-          <div>
-            <h3><a href="https://hal.mines-ales.fr/hal-03770882">Leaving no one behind: Impact of soil pollution on biodiversity in the global south: A global call for action</a></h3>
-            <p>Raimi MO, Iyingiala AA, Sawyerr OH, Saliu AO, Ebuete AW, Emberru RE, <b>Nimisingha DS</b>, Osungbemiro WB</p>
-            <p>Book chapter in Biodiversity in Africa: Potentials, Threats and Conservation, 205–237. Springer Nature Singapore</p>
-          </div>
-        </li>
-        <li data-type="other">
+        <li data-type="other" data-doi="10.5281/zenodo.24931171">
           <span class="year">2026</span>
           <div>
             <h3><a href="https://doi.org/10.5281/zenodo.24931171">Getting the right patient to the right hospital: A simulation-and-gaming toolkit for planning medical surge response in the oil and gas industry</a></h3>
@@ -311,111 +176,32 @@
             <p>Preprint, Zenodo</p>
           </div>
         </li>
-        <li data-type="other">
+        <li data-type="journal" data-doi="10.1504/ijem.2024.143325">
           <span class="year">2024</span>
           <div>
-            <h3>Assessing air quality at waste dump site of Plateau State University, Bokkos, Nigeria: Evaluating socio-economic and health implications for the community</h3>
-            <p>Jatau SS, Kakwi JD, Raimi MO, Babatunde AA, Ayeleso AO, <b>Amakama NJ</b>, … Abdulraheem FA</p>
-            <p>Preprint</p>
-          </div>
-        </li>
-        <li data-type="talk">
-          <span class="year">2026</span>
-          <div>
-            <h3>Waste-to-energy potential and environmental burden of gas flaring in the Niger Delta: A twelve-year kernel density analysis</h3>
-            <p>Raimi MO, <b>Amakama NJ</b>, Akayinaboderi AE</p>
-            <p>SPECTRA International Conference, 3(1), 130–132. Koozakar Publishers</p>
-          </div>
-        </li>
-        <li data-type="talk">
-          <span class="year">2026</span>
-          <div>
-            <h3>Enhancing collaboration and interoperability in disaster healthcare systems: A simulation-based narrative review of emergency department coordination</h3>
-            <p><b>Amakama NJ</b>, Dusserre G</p>
-            <p>Paper, TIEMS Hybrid Annual Conference, China</p>
-          </div>
-        </li>
-        <li data-type="talk">
-          <span class="year">2025</span>
-          <div>
-            <h3>Demystifying AI/ML in cybersecurity: Theory, assumptions, and practical deployment gap</h3>
-            <p>Shombot ES, Dusserre G, Bestak R, Ahmed NB, <b>Amakama NJ</b>, Ogbonoko JF, Ukwuoma HC</p>
-            <p>Paper, TIEMS Hybrid Annual Conference, Brindisi, Italy</p>
-          </div>
-        </li>
-        <li data-type="talk">
-          <span class="year">2024</span>
-          <div>
-            <h3>Predicting the impact of mobile field hospital deployment on emergency department wait times: An agent-based simulation</h3>
-            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW</p>
-            <p>Paper, International Conference on Healthcare Simulation Technologies (ICHST-24), Munich</p>
-          </div>
-        </li>
-        <li data-type="talk">
-          <span class="year">2023</span>
-          <div>
-            <h3>Assessing patient mortality outcomes in disaster scenarios: An agent-based modelling approach</h3>
-            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW</p>
-            <p>Poster, Qatar Process Safety Symposium, Doha</p>
-          </div>
-        </li>
-        <li data-type="talk">
-          <span class="year">2023</span>
-          <div>
-            <h3>An evaluation of the effect of ambulance strategy on patient mortality outcome from hospital systems: A simulation study in the context of industrial disaster response</h3>
-            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW</p>
-            <p>Paper, TIEMS Hybrid Annual Conference, South Africa</p>
-          </div>
-        </li>
-        <li data-type="talk">
-          <span class="year">2023</span>
-          <div>
-            <h3>Risk management and disaster response in the oil and gas industry: Modelling and implementation of interoperable healthcare systems solution for disaster response in the oil and gas industry</h3>
+            <h3><a href="https://doi.org/10.1504/ijem.2024.143325">An agent-based simulation study on the effect of ambulance dispatch policies on patient mortality in hospital systems: A disaster response test case</a></h3>
             <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW, Zacharewicz G</p>
-            <p>Poster, Colloque IMT 2023: Sécurité et Résilience, Paris</p>
+            <p>International Journal of Emergency Management, 19(1), 25–50</p>
           </div>
         </li>
-        <li data-type="talk">
+        <li data-type="journal" data-doi="10.54536/ajmri.v3i4.2937">
+          <span class="year">2024</span>
+          <div>
+            <h3><a href="https://doi.org/10.54536/ajmri.v3i4.2937">How effective are tabletop role-playing (serious) games in understanding and validating the predictive capabilities of disaster response agent-based models?</a></h3>
+            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW, Zacharewicz G</p>
+            <p>American Journal of Multidisciplinary Research and Innovation, 3(4), 49–61</p>
+          </div>
+        </li>
+        <li data-type="other" data-doi="10.1007/978-981-19-3326-4_8">
           <span class="year">2022</span>
           <div>
-            <h3>Risk management and disaster response in the oil and gas industry: Set-up, design, and implementation of innovative and interoperable solutions for a mobile field hospital dedicated to the oil and gas industry</h3>
-            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A</p>
-            <p>Poster, Colloque IMT: Gestion de crise et numérique, Paris</p>
-          </div>
-        </li>
-        <li data-type="progress">
-          <span class="year">2026</span>
-          <div>
-            <h3>Beyond the exercise: Evaluating outcomes and organisational learning in multi-agency disaster preparedness simulations: A systematic review</h3>
-            <p><b>Amakama NJ</b>, Brown GB, McMullan C</p>
-            <p>In preparation</p>
-          </div>
-        </li>
-        <li data-type="progress">
-          <span class="year">2026</span>
-          <div>
-            <h3>Evaluating mobile field hospitals deployment as a disaster response strategy in reducing emergency departments' wait times: A simulation study</h3>
-            <p><b>Amakama NJ</b>, Dusserre G, Cadiere A, Schuette RW</p>
-            <p>Under review</p>
-          </div>
-        </li>
-        <li data-type="progress">
-          <span class="year">2026</span>
-          <div>
-            <h3>Transforming disaster response: Narrative review on harnessing telemedicine and emergency medical operating system (EMOS) integration</h3>
-            <p><b>Amakama NJ</b>, Raimi MO, Lawan MI, Petrica A, et al.</p>
-            <p>In preparation</p>
-          </div>
-        </li>
-        <li data-type="progress">
-          <span class="year">2026</span>
-          <div>
-            <h3>The MARPOL Convention, maritime decarbonisation and tidal ecosystem health in Nigeria: A narrative review</h3>
-            <p>Ayibatonbira AA, <b>Amakama NJ</b>, Raimi MO</p>
-            <p>In preparation</p>
+            <h3><a href="https://doi.org/10.1007/978-981-19-3326-4_8">Leaving no one behind: Impact of soil pollution on biodiversity in the global south: A global call for action</a></h3>
+            <p>Raimi MO, Iyingiala AA, Sawyerr OH, Saliu AO, Ebuete AW, Emberru RE, <b>Nimisingha DS</b>, Osungbemiro WB</p>
+            <p>Book chapter in Biodiversity in Africa: Potentials, Threats and Conservation, 205–237. Springer Nature Singapore</p>
           </div>
         </li>
     </ol>
+    <p class="all-pubs"><a href="publications.html">See all publications</a></p>
   </div>
 </section>
 
@@ -549,6 +335,5 @@
   </section>
 </footer>
 <script src="assets/simulation.js"></script>
-<script src="assets/publications.js"></script>
 </body>
 </html>

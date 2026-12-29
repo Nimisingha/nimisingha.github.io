@@ -14,7 +14,9 @@ A plain HTML website. There is nothing to install or build.
 ## Update the site
 
 - **Text:** edit `index.html`. On GitHub, open the file and click the pencil icon.
-- **Publications:** find `<ol class="pub-list">` in `index.html`, copy one `<li>` block and change the details. Set `data-type` to `journal`, `other`, `talk` or `progress`.
+- **Publications:** `publications.html` updates itself. On each visit it asks OpenAlex for works linked to ORCID 0000-0001-9172-2866, refreshes citation counts and adds new works that have a DOI (2026 onwards). To add something by hand, copy one `<li>` block. To hide an automatic entry, add its DOI to `HIDE` in `assets/publications.js`.
+- **Selected publications** on the home page are edited by hand in `index.html`.
+- **Photo:** replace `assets/portrait.jpg`, keeping the same file name.
 - **Colours:** edit the values at the top of `assets/style.css`.
 - **Simulation:** `assets/simulation.js`. It is a simplified illustration, not the published NetLogo model.
 

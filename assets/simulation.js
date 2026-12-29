@@ -62,7 +62,7 @@ if (typeof module !== 'undefined') module.exports = { createSim, step, PATIENTS 
 if (typeof document !== 'undefined') {
   const canvas = document.getElementById('sim-canvas'), g = canvas.getContext('2d');
   const out = document.getElementById('sim-result'), play = document.getElementById('sim-play');
-  const TRIAGE = ['#ff5a5a', '#ffd23f', '#5fe09a'];
+  const TRIAGE = ['#e58f80', '#e6cb82', '#9cc7a8'];
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let rule = 'nearest', withField = false, running = !still, sim, last = 0, hold = 0, previous = '', said = '', visible = true, W = 0, H = 0;
 
@@ -74,7 +74,7 @@ if (typeof document !== 'undefined') {
   };
   const line = (pts, w, c) => { g.beginPath(); pts.forEach((p, i) => g[i ? 'lineTo' : 'moveTo'](p[0] * W, p[1] * H)); g.lineWidth = w; g.strokeStyle = c; g.lineJoin = g.lineCap = 'round'; g.stroke(); };
   const dot = (x, y, r, c) => { g.beginPath(); g.arc(x, y, r, 0, 7); g.fillStyle = c; g.fill(); };
-  const text = (t, x, y, a = 'center', c = '#fff', w = 600) => { g.font = w + ' 14px Barlow, Arial, sans-serif'; g.textAlign = a; g.fillStyle = c; g.fillText(t, x, y); };
+  const text = (t, x, y, a = 'center', c = '#f2f6f7', w = 600) => { g.font = w + ' 14px Barlow, Arial, sans-serif'; g.textAlign = a; g.fillStyle = c; g.fillText(t, x, y); };
   const along = (p, d) => {
     for (let i = 0; i < p.legs.length; i++) {
       if (d <= p.legs[i]) { const f = d / p.legs[i], a = p.path[i], b = p.path[i + 1]; return [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f]; }
@@ -85,27 +85,27 @@ if (typeof document !== 'undefined') {
   function draw() {
     if (!sim || !W) return;
     g.clearRect(0, 0, W, H);
-    for (const k of ['regional', 'city', 'field']) if (k !== 'field' || withField) line(PLACES[k].path, 12, '#27408f');
+    for (const k of ['regional', 'city', 'field']) if (k !== 'field' || withField) line(PLACES[k].path, 12, '#4f6c7c');
     // casualties still at the incident
     const sx = SITE.x * W, sy = SITE.y * H;
-    dot(sx, sy, 34, '#ff7f24');
-    sim.waiting.forEach((l, i) => { const a = i * 2.4, r = 4.6 * Math.sqrt(i); dot(sx + r * Math.cos(a), sy + r * Math.sin(a), 3.7, '#0a1b52'); dot(sx + r * Math.cos(a), sy + r * Math.sin(a), 2.8, TRIAGE[l]); });
+    dot(sx, sy, 34, '#c79a74');
+    sim.waiting.forEach((l, i) => { const a = i * 2.4, r = 4.6 * Math.sqrt(i); dot(sx + r * Math.cos(a), sy + r * Math.sin(a), 3.7, '#2b3f4c'); dot(sx + r * Math.cos(a), sy + r * Math.sin(a), 2.8, TRIAGE[l]); });
     text('Incident', sx + (withField ? 40 : 0), withField ? sy + 5 : sy + 54, withField ? 'left' : 'center');
     for (const k of sim.open) {
       const p = PLACES[k], h = sim.at[k], x = p.x * W, y = p.y * H;
-      if (k === 'field') { g.beginPath(); g.moveTo(x, y - 22); g.lineTo(x + 24, y + 17); g.lineTo(x - 24, y + 17); g.closePath(); g.fillStyle = '#ff7f24'; g.fill(); }
-      else { g.fillStyle = '#fff'; g.fillRect(x - 18, y - 18, 36, 36); g.font = '600 24px Barlow, Arial, sans-serif'; g.textAlign = 'center'; g.fillStyle = '#0a1b52'; g.fillText('H', x, y + 9); }
+      if (k === 'field') { g.beginPath(); g.moveTo(x, y - 22); g.lineTo(x + 24, y + 17); g.lineTo(x - 24, y + 17); g.closePath(); g.fillStyle = '#c79a74'; g.fill(); }
+      else { g.fillStyle = '#f2f6f7'; g.fillRect(x - 18, y - 18, 36, 36); g.font = '600 24px Barlow, Arial, sans-serif'; g.textAlign = 'center'; g.fillStyle = '#2b3f4c'; g.fillText('H', x, y + 9); }
       // name, and treated count, clear of the roads
       const above = k === 'regional';
       text(p.name, x, above ? y - 27 : y + 36);
       const qx = x + 30;
       h.beds.forEach((b, i) => dot(qx + (i % 3) * 10, y - 12 + Math.floor(i / 3) * 10, 3.8, TRIAGE[b.level]));
       h.queue.forEach((l, i) => { g.beginPath(); g.arc(x - 30 - (i % 4) * 10, y - 12 + Math.floor(i / 4) * 10, 3.2, 0, 7); g.lineWidth = 1.8; g.strokeStyle = TRIAGE[l]; g.stroke(); });
-      if (above) text(h.treated + ' treated', qx, y + 20, 'left', '#c9d3fb', 500); else text(h.treated + ' treated', x, y + 54, 'center', '#c9d3fb', 500);
+      if (above) text(h.treated + ' treated', qx, y + 20, 'left', '#cddae0', 500); else text(h.treated + ' treated', x, y + 54, 'center', '#cddae0', 500);
     }
     for (const c of sim.crews) if (c.state !== 'idle') {
       const [px, py] = along(PLACES[c.to], Math.max(0, c.pos)), x = px * W, y = py * H;
-      g.fillStyle = '#fff'; g.fillRect(x - 8, y - 6, 16, 12);
+      g.fillStyle = '#f2f6f7'; g.fillRect(x - 8, y - 6, 16, 12);
       if (c.patient !== null) dot(x, y, 4, TRIAGE[c.patient]);
     }
     const mean = sim.started ? Math.round(sim.waitSum / sim.started) : 0;
